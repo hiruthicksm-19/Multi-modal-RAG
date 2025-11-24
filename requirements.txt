@@ -1,0 +1,10 @@
+flask==3.0.0
+mistralai==0.1.8
+astrapy>=1.0.0
+pillow==10.1.0
+python-dotenv==1.0.0
+requests==2.31.0
+PyMuPDF
+pdf2image
+pytesseract
+python-docx
